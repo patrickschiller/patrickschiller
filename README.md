@@ -37,6 +37,8 @@ These are independent open-source projects I build using **Agentic Engineering**
 - **[OpenClockwork](https://github.com/patrickschiller/openclockwork):** Self-hosted time tracking for solo businesses and teams, with QR/PIN terminals, work schedules, leave requests, and approvals.
 - **[SourceBraid](https://github.com/patrickschiller/sourcebraid):** Save web pages and PDFs as Markdown in your own private GitHub repository. Capture sources on iOS, Chrome, or Firefox and search your archive locally with the Codex plugin.
 
+I'm also an **[OpenClaw](https://github.com/openclaw/openclaw) contributor**. I [added a recovery option](https://github.com/openclaw/openclaw/pull/169410) for updates blocked after a filesystem remount.
+
 ## 🏢 Building at Bütema AG
 
 At Bütema AG, I lead the technical vision for Digital Signage, Mobile ERP, and connected retail platforms.
