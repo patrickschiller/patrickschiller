@@ -20,7 +20,7 @@ I run my own multi-agent AI infrastructure built around **OpenClaw**, combining 
 
 - **Mac Studio — Production:** My primary OpenClaw environment for daily operations, agent orchestration, software engineering, and automation.
 - **Mac mini — Neo Lab:** A dedicated environment for testing new OpenClaw releases, experimental workflows, and integrations.
-- **Hybrid LLM Infrastructure:** I use OpenAI Codex, Ollama, and cloud-based models, choosing the model to fit each agent's role and workload.
+- **Hybrid LLM Infrastructure:** I use OpenAI Codex, Ollama, and cloud-based models, choosing the model to fit each agent's role and workload. I built much of the software featured here with Claude Code, which I still use occasionally.
 - **Agentic Development:** Agents monitor GitHub issues, triage new requests, and draft specifications with OpenSpec. I review the scope before implementation and verify the results against the spec.
 - **Cross-Device Integration:** I use OpenClaw across macOS, iOS, and watchOS, and test Android integrations in Neo Lab.
 
