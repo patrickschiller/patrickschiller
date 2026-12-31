@@ -2,7 +2,7 @@
 
 I build high-integrity software and AI-driven ecosystems, with a focus on **Agentic Engineering**: turning AI agents, LLMs, and autonomous workflows into reliable, secure, and production-ready systems.
 
-As CTO of [Bütema AG](https://www.buetema-ag.de), I combine hands-on engineering with technical leadership across retail technology, infrastructure, and scalable product platforms.
+As CTO of Bütema AG, I combine hands-on engineering with technical leadership across retail technology, infrastructure, and scalable product platforms.
 
 ## 🧠 Agentic Engineering & LLMs
 
@@ -12,23 +12,34 @@ As CTO of [Bütema AG](https://www.buetema-ag.de), I combine hands-on engineerin
 - **AI Governance:** Certified AI Officer with a focus on responsible AI adoption and the **EU AI Act**.
 - **Application Architecture:** Production systems using **TypeScript, NestJS, React, PostgreSQL, and Swift**, with Linux hosting on **Hetzner**.
 
-## 🦞 My AI Setup
+## 🦞 My AI Infrastructure
 
-**Neo** is my personal OpenClaw agent. It tracks GitHub issues, monitors relevant project activity, and conducts targeted research to keep development work and technical decisions moving.
+I run my own multi-agent AI infrastructure built around **OpenClaw**, combining local and cloud-based language models with specialized agents, automated workflows, and human oversight.
 
-My local AI environment runs across a **Mac Studio and Mac mini**, combining OpenClaw workloads with local models served by **Ollama** and cloud models. I use PickerMux to select my Ollama models directly in Codex Desktop alongside native Codex models.
+**Neo** is my personal AI assistant. It coordinates specialized agents for software engineering, research, and day-to-day operations.
+
+- **Mac Studio — Production:** My primary OpenClaw environment for daily operations, agent orchestration, software engineering, and automation.
+- **Mac mini — Neo Lab:** A dedicated environment for testing new OpenClaw releases, experimental workflows, and integrations.
+- **Hybrid LLM Infrastructure:** I use OpenAI Codex, Ollama, and cloud-based models, choosing the model to fit each agent's role and workload.
+- **Agentic Development:** Agents monitor GitHub issues, triage new requests, and draft specifications with OpenSpec. I review the scope before implementation and verify the results against the spec.
+- **Cross-Device Integration:** I use OpenClaw across macOS, iOS, and watchOS, and test Android integrations in Neo Lab.
+
+I also build my own tools: **PickerMux** for model selection in Codex Desktop and **OpenClaw Quick Route** for routing individual requests to the right model.
+
+My focus is not just on using AI agents, but on engineering the infrastructure that makes them reliable, maintainable, and useful in everyday work.
 
 ## 🌱 Open Source
 
-These are personal hobby projects. I built all three entirely using AI agents.
+These are independent open-source projects I build using **Agentic Engineering** practices. AI agents handle implementation tasks, while I drive product direction, architecture, technical decisions, and quality assurance.
 
-- **[PickerMux](https://github.com/patrickschiller/pickermux):** A macOS utility that adds local Ollama and LM Studio models to the Codex Desktop model picker alongside native Codex models. The menu bar shows token usage and, for Ollama, live progress and estimated generation speed. An optional window displays streamed thinking text.
-- **[SourceBraid](https://github.com/patrickschiller/sourcebraid):** Save web pages and PDFs as Markdown with source metadata in a private GitHub repository you control. Capture sources with the [iOS app](https://apps.apple.com/us/app/sourcebraid/id6798551232) and its share extension, or the [Chrome](https://chromewebstore.google.com/detail/sourcebraid/boogkinabicifhgglfccacjokednccgc) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/sourcebraid/) extensions. The Codex plugin lets you search your archive locally.
-- **[OpenClockwork](https://github.com/patrickschiller/openclockwork):** Self-hosted time tracking for solo businesses and teams. Solo mode tracks your own work; Team mode adds QR/PIN tablet terminals, work schedules, leave requests, and manager and HR approvals. The German and English web app supports configurable core hours and break rules.
+- **[PickerMux](https://github.com/patrickschiller/pickermux):** Use Ollama and LM Studio models alongside native models in Codex Desktop. Track token usage in the macOS menu bar and see live generation progress for Ollama.
+- **[OpenClaw Quick Route](https://github.com/patrickschiller/openclaw-quick-route):** A local router that sends short, standalone questions to a utility model and keeps complex tasks and follow-ups on the selected model.
+- **[OpenClockwork](https://github.com/patrickschiller/openclockwork):** Self-hosted time tracking for solo businesses and teams, with QR/PIN terminals, work schedules, leave requests, and approvals.
+- **[SourceBraid](https://github.com/patrickschiller/sourcebraid):** Save web pages and PDFs as Markdown in your own private GitHub repository. Capture sources on iOS, Chrome, or Firefox and search your archive locally with the Codex plugin.
 
 ## 🏢 Building at Bütema AG
 
-At [Bütema AG](https://www.buetema-ag.de), I lead the technical vision for Digital Signage, Mobile ERP, and connected retail platforms.
+At Bütema AG, I lead the technical vision for Digital Signage, Mobile ERP, and connected retail platforms.
 
 - **Mobile ERP:** Real-time applications connecting store operations with enterprise merchandise systems.
 - **Digital Signage:** CMS, device, and infrastructure platforms for global screen and LED networks.
@@ -37,4 +48,4 @@ At [Bütema AG](https://www.buetema-ag.de), I lead the technical vision for Digi
 
 ⛳ **Golf — HCP <14** · 🍷 **Wine enthusiast**
 
-> Excellence through innovation. Turning ambitious visions into scalable, production-ready solutions.
+> I don't just use AI to build software. I build software to make AI work better.
